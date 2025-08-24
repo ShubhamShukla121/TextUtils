@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/devil/static/css/main.dc4d6ff2.css",
+    "main.js": "/devil/static/js/main.a45cd644.js",
+    "static/js/453.cc163622.chunk.js": "/devil/static/js/453.cc163622.chunk.js",
+    "index.html": "/devil/index.html",
+    "main.dc4d6ff2.css.map": "/devil/static/css/main.dc4d6ff2.css.map",
+    "main.a45cd644.js.map": "/devil/static/js/main.a45cd644.js.map",
+    "453.cc163622.chunk.js.map": "/devil/static/js/453.cc163622.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.dc4d6ff2.css",
+    "static/js/main.a45cd644.js"
+  ]
+}
